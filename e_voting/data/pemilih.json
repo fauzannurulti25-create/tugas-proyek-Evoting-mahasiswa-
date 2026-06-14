@@ -1,0 +1,7 @@
+[
+    {"id": "PM001", "nama": "Ayu", "jurusan": "SI", "sudah_memilih": false},
+    {"id": "PM002", "nama": "Budi", "jurusan": "TI", "sudah_memilih": false},
+    {"id": "PM003", "nama": "Citra", "jurusan": "SI", "sudah_memilih": false},
+    {"id": "PM004", "nama": "Dewi", "jurusan": "MI", "sudah_memilih": false},
+    {"id": "PM005", "nama": "Eko", "jurusan": "TI", "sudah_memilih": false}
+]
